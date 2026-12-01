@@ -66,7 +66,7 @@ fn main() {
 fn scan_solutions_and_generate_manifest(project_root: &Path) -> Vec<SolutionInfo> {
     let mut solution_paths = vec![];
 
-    for year in 2015..=2025 {
+    for year in 2015..=2026 {
         for day in 1..=25 {
             for part in 1..=2 {
                 let rel_path = format!("{}/day_{:02}/task_{}", year, day, part);
